@@ -1,0 +1,332 @@
+{
+  "source": "Local training CSVs (provenance supplied by owner)",
+  "inputs": {
+    "train_transaction.csv": {
+      "bytes": 683351067,
+      "columns": 394,
+      "selected": [
+        "TransactionID",
+        "TransactionDT",
+        "isFraud",
+        "TransactionAmt",
+        "ProductCD",
+        "card3",
+        "card4",
+        "card6",
+        "addr1",
+        "addr2",
+        "P_emaildomain",
+        "R_emaildomain",
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "sha256": "3a5c83ab6b3cc13dcabe5ffa9f522307fd5f7f7b6e6f6a60c32284ca6283d642"
+    },
+    "train_identity.csv": {
+      "bytes": 26529680,
+      "columns": 41,
+      "selected": [
+        "TransactionID",
+        "DeviceType"
+      ],
+      "sha256": "b63c725d8377be90a995268d97f347c17d456b95db45807adcf9f59cd603c37c"
+    }
+  },
+  "raw_time_sorted": true,
+  "tied_time_rows": 33932,
+  "totals": {
+    "rows": 590540,
+    "fraud": 20663,
+    "legitimate": 569877,
+    "fraud_rate": 0.03499000914417313,
+    "first_second": 86400,
+    "last_second": 15811131
+  },
+  "matched_identity": 144233,
+  "unmatched_identity": 446307,
+  "unique_join_keys": true,
+  "memory_bytes": 125803185,
+  "missing": {
+    "TransactionID": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "isFraud": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "TransactionDT": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "TransactionAmt": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "ProductCD": {
+      "count": 0,
+      "fraction": 0.0
+    },
+    "card3": {
+      "count": 1565,
+      "fraction": 0.0026501168422122124
+    },
+    "card4": {
+      "count": 1577,
+      "fraction": 0.00267043722694483
+    },
+    "card6": {
+      "count": 1571,
+      "fraction": 0.0026602770345785214
+    },
+    "addr1": {
+      "count": 65706,
+      "fraction": 0.1112642666034477
+    },
+    "addr2": {
+      "count": 65706,
+      "fraction": 0.1112642666034477
+    },
+    "P_emaildomain": {
+      "count": 94456,
+      "fraction": 0.1599485216920107
+    },
+    "R_emaildomain": {
+      "count": 453249,
+      "fraction": 0.7675161716395164
+    },
+    "M1": {
+      "count": 271100,
+      "fraction": 0.4590713584177194
+    },
+    "M2": {
+      "count": 271100,
+      "fraction": 0.4590713584177194
+    },
+    "M3": {
+      "count": 271100,
+      "fraction": 0.4590713584177194
+    },
+    "M4": {
+      "count": 281444,
+      "fraction": 0.47658753005723575
+    },
+    "M5": {
+      "count": 350482,
+      "fraction": 0.5934940901547736
+    },
+    "M6": {
+      "count": 169360,
+      "fraction": 0.28678836319300977
+    },
+    "M7": {
+      "count": 346265,
+      "fraction": 0.5863531682866528
+    },
+    "M8": {
+      "count": 346252,
+      "fraction": 0.5863311545365258
+    },
+    "M9": {
+      "count": 346252,
+      "fraction": 0.5863311545365258
+    },
+    "DeviceType": {
+      "count": 449730,
+      "fraction": 0.7615572188166763
+    }
+  },
+  "amount_quantiles": {
+    "0.0": 0.251,
+    "0.5": 68.769,
+    "0.95": 445.0,
+    "0.99": 1104.0,
+    "1.0": 31937.391
+  },
+  "features": [
+    "TransactionAmt",
+    "ProductCD",
+    "card3",
+    "card4",
+    "card6",
+    "addr1",
+    "addr2",
+    "P_emaildomain",
+    "R_emaildomain",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "DeviceType"
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "rows": 27596,
+      "fraud": 804,
+      "fraud_rate": 0.029134657196695172
+    },
+    {
+      "week": 2,
+      "rows": 28463,
+      "fraud": 717,
+      "fraud_rate": 0.02519059832062678
+    },
+    {
+      "week": 3,
+      "rows": 35701,
+      "fraud": 869,
+      "fraud_rate": 0.02434105487241254
+    },
+    {
+      "week": 4,
+      "rows": 34906,
+      "fraud": 724,
+      "fraud_rate": 0.02074141981321263
+    },
+    {
+      "week": 5,
+      "rows": 24539,
+      "fraud": 889,
+      "fraud_rate": 0.036228045152614206
+    },
+    {
+      "week": 6,
+      "rows": 20919,
+      "fraud": 803,
+      "fraud_rate": 0.038386156126009846
+    },
+    {
+      "week": 7,
+      "rows": 20564,
+      "fraud": 823,
+      "fraud_rate": 0.04002139661544447
+    },
+    {
+      "week": 8,
+      "rows": 19761,
+      "fraud": 862,
+      "fraud_rate": 0.043621274227012806
+    },
+    {
+      "week": 9,
+      "rows": 21432,
+      "fraud": 927,
+      "fraud_rate": 0.04325307950727884
+    },
+    {
+      "week": 10,
+      "rows": 22534,
+      "fraud": 996,
+      "fraud_rate": 0.0441998757433212
+    },
+    {
+      "week": 11,
+      "rows": 20953,
+      "fraud": 880,
+      "fraud_rate": 0.04199875912757123
+    },
+    {
+      "week": 12,
+      "rows": 20175,
+      "fraud": 676,
+      "fraud_rate": 0.033506815365551425
+    },
+    {
+      "week": 13,
+      "rows": 22391,
+      "fraud": 912,
+      "fraud_rate": 0.0407306507078737
+    },
+    {
+      "week": 14,
+      "rows": 27429,
+      "fraud": 884,
+      "fraud_rate": 0.03222866309380583
+    },
+    {
+      "week": 15,
+      "rows": 21269,
+      "fraud": 718,
+      "fraud_rate": 0.03375805162442992
+    },
+    {
+      "week": 16,
+      "rows": 20891,
+      "fraud": 866,
+      "fraud_rate": 0.0414532573835623
+    },
+    {
+      "week": 17,
+      "rows": 21078,
+      "fraud": 1069,
+      "fraud_rate": 0.05071638675396148
+    },
+    {
+      "week": 18,
+      "rows": 23575,
+      "fraud": 833,
+      "fraud_rate": 0.03533404029692471
+    },
+    {
+      "week": 19,
+      "rows": 19258,
+      "fraud": 727,
+      "fraud_rate": 0.03775054522795721
+    },
+    {
+      "week": 20,
+      "rows": 18572,
+      "fraud": 611,
+      "fraud_rate": 0.03289898772345466
+    },
+    {
+      "week": 21,
+      "rows": 18549,
+      "fraud": 639,
+      "fraud_rate": 0.03444929645803008
+    },
+    {
+      "week": 22,
+      "rows": 21443,
+      "fraud": 660,
+      "fraud_rate": 0.030779275287972765
+    },
+    {
+      "week": 23,
+      "rows": 19811,
+      "fraud": 565,
+      "fraud_rate": 0.02851950936348493
+    },
+    {
+      "week": 24,
+      "rows": 21038,
+      "fraud": 729,
+      "fraud_rate": 0.034651582850080805
+    },
+    {
+      "week": 25,
+      "rows": 19941,
+      "fraud": 733,
+      "fraud_rate": 0.036758437390301386
+    },
+    {
+      "week": 26,
+      "rows": 17752,
+      "fraud": 747,
+      "fraud_rate": 0.042079765660207304
+    }
+  ]
+}

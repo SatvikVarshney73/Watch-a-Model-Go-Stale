@@ -1,0 +1,32 @@
+# Weekly boundaries are anchored to Batch A deployment. Delay comes from config.toml.
+rolling_weeks = 8
+period_weeks = 3
+cooldown_weeks = 2
+# Check the latest input drift and older matured error costs before paying for a fit.
+error_ratio = 1.10
+recoverable_share = 0.10
+# Require estimated savings over the next two weeks to cover one fit, after shrinkage.
+horizon_weeks = 2
+gain_discount = 0.50
+
+[drift]
+psi = 0.20
+total_variation = 0.10
+missing_delta = 0.05
+min_rows = 100
+
+# Illustrative units, not a bank's realized losses. Costs per FN, FP and training attempt.
+[scenarios.base]
+miss = 100
+alert = 5
+fit = 1000
+
+[scenarios.expensive_reviews]
+miss = 100
+alert = 20
+fit = 1000
+
+[scenarios.expensive_training]
+miss = 100
+alert = 5
+fit = 10000
